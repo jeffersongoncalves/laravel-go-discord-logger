@@ -2,6 +2,10 @@
 
 # Laravel Go Discord Logger
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-discord-logger?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-discord-logger/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-discord-logger/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-discord-logger/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-discord-logger?style=flat-square)](LICENSE.md)
+
 Send [Laravel for Go](https://laravel.com/go) logs to Discord: error grouping, deduplication with an "occurred N×" summary, rate limiting, secret redaction, per-level webhooks and mentions, and background delivery with 429/5xx retries.
 
 Go port of [jeffersongoncalves/laravel-discord-logger](https://github.com/jeffersongoncalves/laravel-discord-logger).
